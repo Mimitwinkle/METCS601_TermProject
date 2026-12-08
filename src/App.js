@@ -1,5 +1,5 @@
 import './App.css';
-import { BrowserRouter, Link, Route, Routes } from 'react-router-dom';
+import { HashRouter, Link, Route, Routes } from 'react-router-dom';
 import About from './components/About';
 import Contact from './components/Contact';
 import Gallery from './components/Gallery';
@@ -8,7 +8,7 @@ import Homepage from './components/Homepage';
 
 function App() {
   return (
-    <BrowserRouter>
+    <HashRouter>
       <div className="page">
         <header className="header">
           <div className="header-inner">
@@ -31,7 +31,7 @@ function App() {
 
         <footer className="footer container">© 2026 Kelly Hills</footer>
       </div>
-    </BrowserRouter>
+    </HashRouter>
   );
 }
 
