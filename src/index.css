@@ -1,0 +1,28 @@
+:root {
+  --color-charcoal: #282828;
+  --color-slate: #6e757e;
+  --color-sky: #8fbae7;
+  --color-blue: #5797e2;
+  --color-navy: #1f2332;
+  --color-surface: #ffffff;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  background: var(--color-surface);
+  color: var(--color-charcoal);
+  font-family: Arial, sans-serif;
+}
+
+a:focus-visible {
+  outline: 2px solid var(--color-blue);
+  outline-offset: 3px;
+}
