@@ -1,10 +1,24 @@
-# Getting Started with Create React App
+# Kelly Hills - Portfolio Term Project
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+Welcome! This is a React app which showcases concepts that I've learned throughout Boston University's METCS601 course. This app features HTML5 geolocation, an HTML5 form, responsive layouts with CSS flexbox and CSS grid, CSS transitions, React components, React Router, and JavaScript state management.
 
-## Available Scripts
+When this app is loaded, the browser will request location access from the user. If the user grants permission, the app will show a custom message using the user's city. The city is calculated by taking the coordinates from the user's location and sending them to OpenWeather's geocoding API. If there are errors in this process, they will be logged to the console.
 
-In the project directory, you can run:
+This project also features an "About" page, a gallery, and a functioning contact form.
+
+## How to set up this project
+
+### Configure the contact form
+
+1. Create a Web3Forms access key.
+2. Add `WEB3FORMS_ACCESS_KEY=your_web3forms_api_key` to `.env.local`
+   and restart the development server.
+
+### Configure Homepage location
+
+1. Create an OpenWeather API key.
+2. Add `OPENWEATHER_API_KEY=your_openweather_api_key` to `.env.local`
+   and restart the development server.
 
 ### `npm start`
 
